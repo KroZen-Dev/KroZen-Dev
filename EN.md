@@ -10,40 +10,67 @@
 
 <p align="right"><a href="./README.md">Русский</a></p>
 
-I'm **KroZen**, a full-stack developer based in Kyiv and the founder of [NomadHost](https://nomadhost.xyz/). I like following a request all the way from a button in the UI to a process on the server. Python backend development is my strongest area. I also build websites, Telegram Mini Apps, mobile apps and games in Unity.
+# KroZen · Full-Stack Software Engineer
 
-<img src="./art/stats-en.png" width="100%" alt="8 years coding · around 120 Telegram bots · 10,000+ servers created · 4,900+ NomadHost accounts">
+I'm **KroZen (Vladyslav Holovatyi)**, a full-stack developer based in Kyiv, founder of [NomadHost](https://nomadhost.xyz/), and a software engineering student at Taras Shevchenko National University of Kyiv. My main areas are **Python Backend, Full-Stack Development and Infrastructure Engineering**.
 
-## What I build
+I design APIs, databases, web and mobile interfaces, automate infrastructure, and maintain running services. I enjoy the full development lifecycle: from architecture and business logic to testing, deployment and operations.
 
-| Project | My work |
+<img src="./art/stats-en.png" width="100%" alt="8 years of coding practice · around 120 Telegram bots · 10,000+ servers created · 5,000+ NomadHost accounts">
+
+**1,392+ hours** of recorded WakaTime practice, including **677+ hours in Python**. **3 years** of building NomadHost as of December 2026. Cumulative, self-reported figures.
+
+## Flagship products
+
+| Project | Engineering contribution |
 | :--- | :--- |
-| **[NomadHost](https://nomadhost.xyz/)** | I build the hosting control panel and run the servers. I automated deployments from Git, including dependency installation for Python apps. |
-| **Achivo** | I'm building an Android app for habits and goals with a React Native client and a Django API. I added a task widget, reminders and photo check-ins. |
-| **[Nomad AI Gateway](https://gateway.nomadhost.xyz/)** | I connected seven providers through one OpenAI-compatible API. I implemented model routing, fallbacks, per-key quotas and token-based billing. |
-| **CARGO 17** | My solo 3D horror game follows a truck driver through a polar storm. I'm working on vehicle physics, shaders and sound design in Unity. |
+| **[NomadHost](https://nomadhost.xyz/)** · Hosting & Infrastructure | Founded and continue to develop a hosting platform. Customize Pterodactyl Panel and Wings, build extensions, automate application deployment and server lifecycle management. Work with Docker, networking, backups and security. Developing a VPS offering based on the Incus API. |
+| **Achivo** · Mobile & Full-Stack | Building an Android app for habits, goals and achievements. React Native / Expo, Django API, MariaDB, Firebase and Cloudflare R2. Social features, photo verification, widgets, reminders, Google OAuth and gamification. AAB CI builds, R8 and Google Play closed testing. |
+| **[Nomad AI Gateway](https://gateway.nomadhost.xyz/)** · AI Infrastructure | OpenAI-compatible API unifying seven AI providers. Smart routing, fallback, circuit breakers, TTL caching, API key quotas, token billing and a user dashboard. FastAPI, Pydantic, MariaDB. [API documentation](https://gateway.nomadhost.xyz/docs). |
+| **CARGO 17: WHITEOUT** · Game Development | Solo 3D Unity game in development. Working on vehicle physics, gameplay, environments, PBR materials, shaders and spatial audio. |
 
-## Toolkit
+## Selected engineering projects
 
-| Area | Technologies |
+| Project | Engineering contribution |
 | :--- | :--- |
-| Backend | Python · Django · FastAPI · aiogram · PHP · Node.js |
-| Web and mobile | TypeScript · JavaScript · HTML · CSS · React Native · Expo |
-| Data and messaging | PostgreSQL · MariaDB · Redis · Celery · Kafka |
-| Infrastructure | Linux · Docker · Incus · Pterodactyl · Cloudflare R2 · GitHub Actions |
-| Games and graphics | C# · Unity · Java · OpenCV · NumPy |
+| **SP Vanda** · Team Development | Contribute to student parliament services at KNU's Faculty of Information Technology: Telegram support bot, Ukrainian-language menu, navigation, pull requests and code review. Participated in restoring production services including the API, Kafka and monitoring. |
+| **[AI-TQA](https://pypi.org/project/ai-tqa/)** · Python Library / NLP | Python text analysis library published on PyPI: Russian and Ukrainian language support, text normalization and OCR integration. Reported project evaluation accuracy: 87.46% on 500 sentences. |
+| **TwinShade** · Security & Applied ML | Experimental Minecraft ban-evasion detection based on behavioral features. Java / Paper, FastAPI, MySQL, 35-dimensional vectors, online normalization, k-NN and cosine similarity. MVP. |
+| **KNU Visual STEM** · Computer Vision | Team image processing project: HSV, Otsu thresholding, LBP, adaptive binarization and morphological operations. Processing pipelines, CLI, GUI and evaluation with MSE, PSNR, SSIM, IoU and Dice. |
 
 <details>
-<summary><strong>Engineering notes · Verifying telemetry recovery</strong></summary>
+<summary><strong>Engineering case study · Secure Telemetry — 300/300 frames recovered</strong></summary>
 
-For **Secure Telemetry**, a team project at Taras Shevchenko National University of Kyiv, I designed the binary frame format, built the Huffman codec interface and integrated the processing stages.
+In a collaborative research project at KNU, I was responsible for binary frame serialization, the Huffman codec interface and pipeline integration. The system combines MLP telemetry classification, genetic optimization, compression and cryptographic protection (AES-256-CTR, HMAC-SHA256, PBKDF2).
 
-We used an independent receiver to verify message integrity, decrypt the payload and reconstruct the original data. After our fixes, the receiver recovered **all 300 frames** in an emergency scenario.
+After fixes in a failure scenario, the team recovered **300 out of 300 frames** using an independent receiver. The team's model achieved approximately 0.808 macro-F1 in the experiment. The work included integration testing and reproducibility checks.
 
 </details>
 
+<details>
+<summary><strong>Engineering case study · NomadHost automation and security</strong></summary>
+
+I build hosting infrastructure tools for automatic server maintenance and cleanup, resource analytics (Dash, Plotly, pandas), Blueprint extensions, network risk checks and API integrations. A separate project, **Radar Security**, monitors Docker containers and alerts administrators to suspicious activity (Node.js, Bash, systemd, Discord). I work with existing PHP and Go codebases, network diagnostics and service recovery.
+
+</details>
+
+## Technology stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Backend** | Python · Django · FastAPI · Flask · aiogram · PHP / Laravel · Node.js |
+| **Web & Mobile** | TypeScript · JavaScript · HTML · CSS · React Native · Expo · Firebase |
+| **Data & Messaging** | PostgreSQL · MariaDB / MySQL · SQLite · Redis · Celery · Kafka |
+| **Infrastructure & DevOps** | Linux · Docker · Incus · Pterodactyl / Wings · Cloudflare R2 · GitHub Actions · Codemagic · Grafana · Prometheus |
+| **AI & Computer Vision** | NumPy · OpenCV · Pillow · TensorFlow / Keras · pandas · Matplotlib |
+| **GameDev & Desktop** | C# · Unity · Java / Paper · .NET |
+
+## Education & experience
+
+**Taras Shevchenko National University of Kyiv** · Faculty of Information Technology · Software Engineering (121) · Second year (2026).
+
+I contribute to the technical division of the faculty's Student Parliament and collaborative STEM projects. My experience includes commercial Telegram bot development, technical support for communities and web projects, Git workflows, code review, automated testing and CI/CD.
+
 ---
 
-**[Message me on Telegram](https://t.me/KroZen_Dev)** · `@KroZen_Dev`
-
-The cube in the header is a nod to my speedcubing hobby. My personal best for a 3×3 is one minute.
+**[Contact me on Telegram](https://t.me/KroZen_Dev)** · `@KroZen_Dev` · [GitHub](https://github.com/KroZen-Dev)
