@@ -5,7 +5,6 @@
 <p align="center">
   <a href="https://t.me/KroZen_Dev"><img src="./art/telegram.png" height="36" alt="Telegram · @KroZen_Dev"></a>&nbsp;&nbsp;
   <a href="https://nomadhost.xyz/"><img src="./art/nomadhost.png" height="36" alt="NomadHost"></a>&nbsp;&nbsp;
-  <a href="https://gateway.nomadhost.xyz/"><img src="./art/gateway.png" height="36" alt="AI Gateway"></a>
 </p>
 
 <p align="right"><a href="./EN.md">English</a></p>
@@ -26,7 +25,6 @@
 | :--- | :--- |
 | **[NomadHost](https://nomadhost.xyz/)** · Hosting & Infrastructure | Основал и развиваю хостинговую платформу. Дорабатываю Pterodactyl Panel и Wings, создаю расширения, автоматизирую развёртывание приложений и управление жизненным циклом серверов. Работаю с Docker, сетями, резервным копированием и безопасностью. Развиваю VPS-направление на Incus API. |
 | **Achivo** · Mobile & Full-Stack | Разрабатываю Android-приложение для привычек, целей и достижений. React Native / Expo, Django API, MariaDB, Firebase, Cloudflare R2. Социальные функции, фото-подтверждение, виджеты, напоминания, Google OAuth и геймификация. CI-сборки AAB, R8 и закрытое тестирование Google Play. |
-| **[Nomad AI Gateway](https://gateway.nomadhost.xyz/)** · AI Infrastructure | OpenAI-совместимый API, объединяющий семь AI-провайдеров. Интеллектуальная маршрутизация, fallback, circuit breaker, TTL-кеширование, квоты API-ключей, токен-биллинг и личный кабинет. FastAPI, Pydantic, MariaDB. [Документация API](https://gateway.nomadhost.xyz/docs). |
 | **CARGO 17: WHITEOUT** · Game Development | Сольная 3D-игра в Unity на стадии разработки. Работаю над физикой транспорта, игровыми механиками, окружением, PBR-материалами, шейдерами и пространственным аудио. |
 
 ## Избранные инженерные проекты
